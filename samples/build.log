@@ -1,0 +1,13 @@
+[  0%] Building CXX object CMakeFiles/app.dir/main.cpp.o
+main.cpp: In function 'int main()':
+main.cpp:12:5: warning: unused variable 'tmp' [-Wunused-variable]
+main.cpp:18:9: error: 'compute' was not declared in this scope
+utils.cpp:4:1: error: expected ';' before 'return'
+/usr/bin/ld: CMakeFiles/app.dir/main.cpp.o: in function `main':
+main.cpp:20: undefined reference to `compute(int)'
+collect2: error: ld returned 1 exit status
+[ RUN      ] ParserSuite.HandlesEmptyInput
+[       OK ] ParserSuite.HandlesEmptyInput (0 ms)
+[ RUN      ] ParserSuite.RejectsBadToken
+[  FAILED  ] ParserSuite.RejectsBadToken (1 ms)
+Compiling module network ...
